@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вишиті рушники — все для весілля</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+          crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Локальний CSS -->
+    <link rel="stylesheet" href="Alina.css">
+<meta name="google-site-verification" content="RiEKx_EIIC1d5TDUtG0W3u1YXeIo3qeOa8mOlTLeqTs" />
+</head>
+<body>
+
+<div class="foto">
+    <img src="Alina.jpg" alt="Аліна Трофимчук" class="foto-image">
+
+    <div class="interview">
+        <h1>Мої вітання всім <i class="fa-regular fa-face-smile-wink"></i></h1>
+
+        <p>
+            Мене звати Аліна. Я займаюся вишивкою і всім, що з нею пов’язане, вже більше 20 років.
+            Маю велику колекцію рушників ручної роботи, вишитих різноманітними техніками:
+            квіткові мотиви, геометрія, дерево життя, рушники для вінчання,
+            на образи, «під хліб» та «під ноги».
+        </p>
+
+        <p>
+            Також пропоную весільні аксесуари: весільні набори, свічки,
+            ткані рушники та інші традиційні елементи.
+        </p>
+    </div>
+</div>
+
+<div class="soc">
+    <h2>У моїх соціальних мережах ви можете ознайомитись з каталогом виробів:</h2>
+    <ul>
+        <li>
+            <a href="https://www.facebook.com/groups/457800535837218" target="_blank">
+                <i class="fa-brands fa-square-facebook"></i>
+                Вишиті рушники — все для весілля
+            </a>
+        </li>
+        <li>
+            <a href="https://www.instagram.com/vushuti_ryshnuki" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+                vushuti_ryshnuki
+            </a>
+        </li>
+    </ul>
+</div>
+
+<div class="contact">
+    <h3>Якщо маєте питання — телефонуйте, буду рада допомогти</h3>
+    <p>Контакти <i class="fa-regular fa-hand-point-down"></i></p>
+
+    <ul>
+        <li>+380 93 369 94 52</li>
+        <li>+380 96 403 22 78</li>
+    </ul>
+
+    <h4>З нетерпінням чекаю на ваші дзвінки <i class="fa-regular fa-face-grin-hearts"></i></h4>
+</div>
+
+<!-- Модальне вікно -->
+<div id="myModal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="img01">
+</div>
+
+<script>
+const modal = document.getElementById("myModal");
+const img = document.querySelector(".foto-image");
+const modalImg = document.getElementById("img01");
+const closeBtn = document.querySelector(".close");
+
+img.addEventListener("click", () => {
+    modal.style.display = "block";
+    modalImg.src = img.src;
+});
+
+closeBtn.addEventListener("click", () => {
+    modal.style.display = "none";
+});
+
+modal.addEventListener("click", (e) => {
+    if (e.target === modal) {
+        modal.style.display = "none";
+    }
+});
+</script>
+
+</body>
+</html>

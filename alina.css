@@ -1,0 +1,101 @@
+body {
+    font-family: "Comic Sans MS", Arial, sans-serif;
+    background-color: rgba(70, 57, 3, 0.62);
+    margin: 40px;
+    padding: 20px;
+}
+
+h1 {
+    color: brown;
+    font-size: 2.5rem;
+    text-align: center;
+    font-weight: 900;
+}
+
+h2, h3, h4, p {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+a {
+    color: brown;
+    text-decoration: none;
+}
+
+a:hover {
+    color: green;
+}
+
+.foto {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.foto-image {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 10px 10px 5px grey;
+}
+
+@media (min-width: 768px) {
+    .foto {
+        flex-direction: row;
+    }
+
+    .foto-image {
+        width: 40%;
+        max-width: 800px;
+    }
+
+    .interview {
+        width: 60%;
+    }
+}
+
+.soc {
+    padding-top: 50px;
+}
+
+li {
+    margin-top: 20px;
+    font-size: 2rem;
+}
+
+.contact {
+    background-color: rgba(80, 68, 59, 0.83);
+    border: 1px solid cornflowerblue;
+    border-radius: 25px;
+    padding: 30px;
+    margin-top: 40px;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0,0,0,0.9);
+    z-index: 1000;
+}
+
+.modal-content {
+    position: absolute;
+    max-width: 95vw;
+    max-height: 90vh;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
